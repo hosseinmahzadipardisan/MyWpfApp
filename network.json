@@ -1,0 +1,190 @@
+[
+  {
+    "X": 368.4,
+    "Y": 296.40000000000003,
+    "Width": 60,
+    "Height": 60,
+    "Device": {
+      "Id": "SEC-001",
+      "Name": "Sectionalizer 01",
+      "Type": 2,
+      "Protocol": 1,
+      "CurrentIr": 16.746959460034116,
+      "VoltageVr": 19.15266384055825,
+      "Status": "Normal"
+    },
+    "Parent": null,
+    "TopConnector": {
+      "X": 398.4,
+      "Y": 296.40000000000003
+    },
+    "BottomConnector": {
+      "X": 398.4,
+      "Y": 356.40000000000003
+    }
+  },
+  {
+    "X": 190,
+    "Y": 178.8,
+    "Width": 60,
+    "Height": 60,
+    "Device": {
+      "Id": "REC-002",
+      "Name": "Recloser 02",
+      "Type": 1,
+      "Protocol": 1,
+      "CurrentIr": 45.45372248134874,
+      "VoltageVr": 19.55280705406727,
+      "Status": "Trip"
+    },
+    "Parent": {
+      "X": 368.4,
+      "Y": 296.40000000000003,
+      "Width": 60,
+      "Height": 60,
+      "Device": {
+        "Id": "SEC-001",
+        "Name": "Sectionalizer 01",
+        "Type": 2,
+        "Protocol": 1,
+        "CurrentIr": 16.746959460034116,
+        "VoltageVr": 19.15266384055825,
+        "Status": "Normal"
+      },
+      "Parent": null,
+      "TopConnector": {
+        "X": 398.4,
+        "Y": 296.40000000000003
+      },
+      "BottomConnector": {
+        "X": 398.4,
+        "Y": 356.40000000000003
+      }
+    },
+    "TopConnector": {
+      "X": 220,
+      "Y": 178.8
+    },
+    "BottomConnector": {
+      "X": 220,
+      "Y": 238.8
+    }
+  },
+  {
+    "X": 42.80000000000001,
+    "Y": 342.00000000000006,
+    "Width": 60,
+    "Height": 60,
+    "Device": {
+      "Id": "SUB-003",
+      "Name": "Substation 03",
+      "Type": 0,
+      "Protocol": 1,
+      "CurrentIr": 154.28049948035738,
+      "VoltageVr": 20.03037688394197,
+      "Status": "Healthy"
+    },
+    "Parent": {
+      "X": 368.4,
+      "Y": 296.40000000000003,
+      "Width": 60,
+      "Height": 60,
+      "Device": {
+        "Id": "SEC-001",
+        "Name": "Sectionalizer 01",
+        "Type": 2,
+        "Protocol": 1,
+        "CurrentIr": 16.746959460034116,
+        "VoltageVr": 19.15266384055825,
+        "Status": "Normal"
+      },
+      "Parent": null,
+      "TopConnector": {
+        "X": 398.4,
+        "Y": 296.40000000000003
+      },
+      "BottomConnector": {
+        "X": 398.4,
+        "Y": 356.40000000000003
+      }
+    },
+    "TopConnector": {
+      "X": 72.80000000000001,
+      "Y": 342.00000000000006
+    },
+    "BottomConnector": {
+      "X": 72.80000000000001,
+      "Y": 402.00000000000006
+    }
+  },
+  {
+    "X": 278.00000000000006,
+    "Y": 492.4000000000001,
+    "Width": 60,
+    "Height": 60,
+    "Device": {
+      "Id": "SUB-004",
+      "Name": "Substation 04",
+      "Type": 0,
+      "Protocol": 1,
+      "CurrentIr": 458.43272892267487,
+      "VoltageVr": 20.45206918429199,
+      "Status": "Healthy"
+    },
+    "Parent": {
+      "X": 42.80000000000001,
+      "Y": 342.00000000000006,
+      "Width": 60,
+      "Height": 60,
+      "Device": {
+        "Id": "SUB-003",
+        "Name": "Substation 03",
+        "Type": 0,
+        "Protocol": 1,
+        "CurrentIr": 154.28049948035738,
+        "VoltageVr": 20.03037688394197,
+        "Status": "Healthy"
+      },
+      "Parent": {
+        "X": 368.4,
+        "Y": 296.40000000000003,
+        "Width": 60,
+        "Height": 60,
+        "Device": {
+          "Id": "SEC-001",
+          "Name": "Sectionalizer 01",
+          "Type": 2,
+          "Protocol": 1,
+          "CurrentIr": 16.746959460034116,
+          "VoltageVr": 19.15266384055825,
+          "Status": "Normal"
+        },
+        "Parent": null,
+        "TopConnector": {
+          "X": 398.4,
+          "Y": 296.40000000000003
+        },
+        "BottomConnector": {
+          "X": 398.4,
+          "Y": 356.40000000000003
+        }
+      },
+      "TopConnector": {
+        "X": 72.80000000000001,
+        "Y": 342.00000000000006
+      },
+      "BottomConnector": {
+        "X": 72.80000000000001,
+        "Y": 402.00000000000006
+      }
+    },
+    "TopConnector": {
+      "X": 308.00000000000006,
+      "Y": 492.4000000000001
+    },
+    "BottomConnector": {
+      "X": 308.00000000000006,
+      "Y": 552.4000000000001
+    }
+  }
+]

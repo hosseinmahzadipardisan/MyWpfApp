@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "dgSpecHash": "L68STGAnItc=",
+  "success": true,
+  "projectFilePath": "E:\\tandis\\MyWpfApp\\MyWpfApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Hossein\\.nuget\\packages\\harfbuzzsharp\\2.8.2.3\\harfbuzzsharp.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\2.8.2.3\\harfbuzzsharp.nativeassets.macos.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\harfbuzzsharp.nativeassets.win32\\2.8.2.3\\harfbuzzsharp.nativeassets.win32.2.8.2.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\livechartscore\\2.0.0-beta.810\\livechartscore.2.0.0-beta.810.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\livechartscore.skiasharpview\\2.0.0-beta.810\\livechartscore.skiasharpview.2.0.0-beta.810.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\livechartscore.skiasharpview.wpf\\2.0.0-beta.810\\livechartscore.skiasharpview.wpf.2.0.0-beta.810.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp\\2.88.3\\skiasharp.2.88.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp.harfbuzz\\2.88.3\\skiasharp.harfbuzz.2.88.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.3\\skiasharp.nativeassets.macos.2.88.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.3\\skiasharp.nativeassets.win32.2.88.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp.views.desktop.common\\2.88.3\\skiasharp.views.desktop.common.2.88.3.nupkg.sha512",
+    "C:\\Users\\Hossein\\.nuget\\packages\\skiasharp.views.wpf\\2.88.3\\skiasharp.views.wpf.2.88.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "MyWpfApp depends on LiveChartsCore.SkiaSharpView.WPF (>= 2.0.0-beta.806) but LiveChartsCore.SkiaSharpView.WPF 2.0.0-beta.806 was not found. LiveChartsCore.SkiaSharpView.WPF 2.0.0-beta.810 was resolved instead.",
+      "projectPath": "E:\\tandis\\MyWpfApp\\MyWpfApp.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\tandis\\MyWpfApp\\MyWpfApp.csproj",
+      "libraryId": "LiveChartsCore.SkiaSharpView.WPF",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'SkiaSharp' 2.88.3 has a known high severity vulnerability, https://github.com/advisories/GHSA-j7hp-h8jx-5ppr",
+      "projectPath": "E:\\tandis\\MyWpfApp\\MyWpfApp.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\tandis\\MyWpfApp\\MyWpfApp.csproj",
+      "libraryId": "SkiaSharp",
+      "targetGraphs": [
+        "net10.0-windows7.0"
+      ]
+    }
+  ]
+}
